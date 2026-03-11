@@ -11,6 +11,11 @@ To reload the staging asset just hit the new button in the sandbox main area, an
 
 A weapon ref is composed of a base ref and a child weapon ref, check [the sample file](../blob/master/Samples/asset.json) if needed
 
+### Limitations
+* At the moment only one handed melee weapons are supported
+* Sometimes the enemy used to test weapon will pick it up using the wrong hand, hit the button again
+* Each time a custom weapon is created a harmless (I guess) `NullReferenceException` will occur, I need to find a workaround
+
 ### How to use ingame weapons as a reference?
 1. Install [this fork](https://discord.com/channels/276735587044556802/276739929961398272/1479068660537757716) of the Unity Explorer in your plugins (both dll)
 2. Boot the game, you can open/close the menu using F7
