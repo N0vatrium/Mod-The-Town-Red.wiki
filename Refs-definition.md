@@ -11,9 +11,17 @@ Vector3? Scale &nbsp;&nbsp;&nbsp;// optional but highly recommanded
 string Model  
 string HoldType &nbsp;&nbsp;&nbsp;// "one", "two_thin", "two_thick"   
 Vector3 HandHold  
+Vector3 HandHoldRight
+Vector3 HandHoldTwoHandRight    
 Vector3 HandHoldEnemy  
-Vector3 HandHoldNonCombat  
+Vector3 HandHoldEnemyRight  
+Vector3 HandHoldEnemyLeft  
+Quaternion HandHoldNonCombatLocalRotationInverse  
+Quaternion HandHoldNonCombatRightLocalRotationInverse  
+Quaternion HandHoldRightTwoLocalRotationInverse  
+Quaternion UseHandHoldLocalRotationInverse  
 Quaternion HandHoldEnemyLocalRotationInverse  
+Quaternion HandHoldEnemyRightLocalRotationInverse  
 bool AttemptToFixStabPosition &nbsp;&nbsp;&nbsp;// idk what it does lol, some weapons have it some don't  
 float BreakChanceOnBlock  
 float BreakChanceOnBlockFullHealth  
